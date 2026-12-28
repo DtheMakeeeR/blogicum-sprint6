@@ -7,7 +7,7 @@ from .models import Comment, Post
 class PostForm(forms.ModelForm):
     class Meta:
         model = Post
-        fields = ('title', 'text', 'category', 'location', 'image', 'pub_date')
+        exclude = ('author',)
         widgets = {'pub_date': forms.DateTimeInput(attrs={'type': 'datetime-local'})}
 
 
