@@ -93,7 +93,7 @@ USE_TZ = True
 
 STATIC_URL = '/static/'
 
-STATICFILES_DIRS = [BASE_DIR / 'assets']
+STATICFILES_DIRS = [BASE_DIR / 'assets'] if (BASE_DIR / 'assets').is_dir() else []
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
